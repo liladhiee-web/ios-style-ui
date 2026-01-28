@@ -1,0 +1,33 @@
+{
+  "name": "ios-style-ui",
+  "version": "1.0.0",
+  "description": "Beautiful iOS-style UI components for web applications",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "ios",
+    "ui",
+    "components",
+    "apple",
+    "design",
+    "mobile",
+    "web",
+    "interface",
+    "buttons",
+    "modal",
+    "alert"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ios-style-ui"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/ios-style-ui/issues"
+  },
+  "homepage": "https://github.com/yourusername/ios-style-ui#readme"
+}
